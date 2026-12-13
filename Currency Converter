@@ -1,0 +1,11 @@
+from tkinter import *
+
+currencywin = Tk()
+currencywin.title("Currency Converter")
+currencywin.geometry('200x500')
+currencywin.config(bg='yellow')
+
+def from_dollar():
+    pass
+
+dollarstring = Label(currencywin, text='Dollar ($) amount', bg='Green')
